@@ -11,6 +11,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/styles.css">
+  <style>
+    .contact-details{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:20px 48px}
+    .contact-details li{display:flex;flex-direction:column;gap:6px}
+    .contact-details span{font-size:.72rem;letter-spacing:.16em;opacity:.7}
+    .contact-details a{font-size:1.25rem;font-weight:600;color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;width:fit-content}
+    .contact-details a:hover{opacity:.8}
+  </style>
   <script src="/assets/config.js"></script>
   <script defer src="/assets/site.js"></script>
 </head>
@@ -325,7 +332,10 @@
     <h2>Construyamos la<br><em>siguiente generación</em><br>de fachadas.</h2>
     <p>BioSkin AI busca avanzar mediante colaboración técnica, industrial y arquitectónica, con validación rigurosa y resultados medibles.</p>
     <a class="btn btn-gold" href="/documentos/Proyecto-piloto-250m2.pdf" target="_blank">Consultar proyecto piloto <span>↗</span></a>
-    <small>Los datos de contacto oficiales se incorporarán cuando la empresa facilite su correo, teléfono o formulario de atención.</small>
+    <ul class="contact-details">
+      <li><span>CORREO ELECTRÓNICO</span><a href="mailto:bioskin@bioskin.com">bioskin@bioskin.com</a></li>
+      <li><span>TELÉFONO</span><a href="tel:+34699699699">699 699 699</a></li>
+    </ul>
   </div>
   <div class="contact-brand">
     <img src="/assets/bioskin-logo.png" alt="Logotipo BioSkin AI">
